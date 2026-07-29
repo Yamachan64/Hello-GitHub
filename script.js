@@ -1,3 +1,3 @@
 document.getElementById("btn").addEventListener("click", function () {
-    alert("GitHub CLIで公開成功！🎉");
+    alert("GitHubへ変更を反映しました！🚀");
 });
