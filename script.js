@@ -1,3 +1,3 @@
 document.getElementById("btn").addEventListener("click", function () {
-    alert("GitHubへ変更を反映しました！🚀");
+  alert("ボタンがクリックされました！変更は正常に反映されています😊");
 });
